@@ -4,7 +4,7 @@
 
 Open nested JSON as an editable grid or an interactive map. Smart Analyzer finds collections inside objects and arrays so you can inspect and edit records locally. The standalone HTML works offline.
 
-[Download Free](https://github.com/LocalStudioDownload/json-visualizer-app/releases/download/2026.12.06/JSONVisualizer.html) · [Product Showcase](https://localstudiodownload.github.io/json-visualizer-app/) · [Official Website](https://jsonvisualizer.app/) · [Getting Started](https://localstudiodownload.github.io/json-visualizer-app/getting-started/)
+[Download Free](https://github.com/LocalStudioDownload/json-visualizer-app/releases/download/2026.12.06.1/JSONVisualizer.html) · [Product Showcase](https://localstudiodownload.github.io/json-visualizer-app/) · [Official Website](https://jsonvisualizer.app/) · [Getting Started](https://localstudiodownload.github.io/json-visualizer-app/getting-started/)
 
 ## Screenshots
 
