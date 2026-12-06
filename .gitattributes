@@ -1,3 +1,4 @@
-# Count the published static pages and their first-party interaction code.
+# Count the standalone HTML and the first-party GitHub Pages code.
+JSONVisualizer.html linguist-language=HTML
 docs/**/*.html -linguist-documentation linguist-detectable
-docs/gallery.js -linguist-documentation linguist-detectable
+docs/gallery.js linguist-language=JavaScript -linguist-documentation linguist-detectable
